@@ -1,0 +1,6 @@
+T = 0.38075000000000003286
+records 114321 visited 114321 leaves 33733 open 0 problems 0 checks 71753
+tables 1.7s
+cache: 71851 checks passed in earlier runs
+leaves checked 33733 improvements checked 38020 failed 0 [] smallest V-T 1.143e-9 time 9s
+ALL PROVEN

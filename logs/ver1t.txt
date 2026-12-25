@@ -1,0 +1,6 @@
+T = 0.38075000000000003286
+records {'imp': 46383, 'leaf': 33733, 'spl': 33732, 'big': 473} | checks 71753 open nodes 0 problems 0 [] 5s
+passed in an earlier run 71737 to do 16
+leaf checked 33733 failed 0 [] smallest V-T 1.18e-09
+imp checked 38020 failed 0 [] smallest V-T 0.00e+00
+62s ALL PROVEN
